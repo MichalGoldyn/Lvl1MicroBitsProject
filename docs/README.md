@@ -1,4 +1,4 @@
-# Document 初稿
+# Document 
 
 ## Group 12 micro:bit Project Documentation
 **Leeds January micro:bit project 2027** · Repository: [Lvl1MicroBitsProject](https://github.com/MichalGoldyn/Lvl1MicroBitsProject)
